@@ -1,4 +1,5 @@
-The Secret to a Healthier, Fresher Home
+[The Secret to a Healthier, Fresher Home](https://cleaningmaidz.com/
+)
 
 Carpets and rugs make our homes warm, stylish, and comfortable — but they also collect more dirt than most people realize. Dust, pollen, pet hair, and even invisible bacteria settle deep within the fibers over time. Regular vacuuming helps, but it’s not enough to remove what’s hiding below the surface.
 
@@ -6,7 +7,7 @@ That’s why professional carpet and rug cleaning plays a vital role in maintain
 Why Regular Carpet and Rug Cleaning Matters
 Every step we take leaves behind tiny particles — soil, food crumbs, pet dander, and outdoor dust. Over weeks and months, these accumulate, causing the carpet to look dull and smell musty. More importantly, trapped allergens and bacteria can impact air quality and even trigger allergies or asthma.
 
-Regular deep cleaning
+**Regular deep cleaning**
 
 Improves air quality by removing pollutants
 Prevents fiber wear and extends carpet life
